@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">ترجمان المانجا</string>
+    <string name="tab_library">المكتبة</string>
+    <string name="tab_sources">المصادر</string>
+    <string name="tab_history">المحفوظات</string>
+    <string name="tab_settings">الإعدادات</string>
+    <string name="import_file">استيراد ملف</string>
+    <string name="import_hint">يدعم ZIP وCBZ وPDF وEPUB</string>
+    <string name="empty_library_title">مكتبتك جاهزة لأول فصل</string>
+    <string name="empty_library_body">استورد ملف ZIP أو CBZ أو PDF أو EPUB من هاتفك، أو استعرض المصادر الخارجية المدعومة لبدء القراءة والترجمة التلقائية.</string>
+    <string name="translate_chapter">ترجمة الفصل كاملًا</string>
+    <string name="stop_translation">إيقاف الترجمة</string>
+    <string name="auto_advance">تقدم تلقائي</string>
+    <string name="search_placeholder">ابحث بالاسم أو التصنيف...</string>
+    <string name="add_source">إضافة مصدر يدوي</string>
+    <string name="rights_notice">يحترم التطبيق شروط استخدام المواقع وحقوق النشر، ولا يتجاوز أنظمة الحماية أو الجدران المدفوعة.</string>
+</resources>

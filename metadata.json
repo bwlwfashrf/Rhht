@@ -1,0 +1,6 @@
+{
+  "name": "ترجمان المانجا",
+  "description": "تطبيق قراءة وترجمة المانهوا والمانجا إلى العربية تلقائيًا باستخدام الذكاء الاصطناعي، مع دعم ملفات ZIP/CBZ/PDF/EPUB والمصادر الخارجية والقراءة دون إنترنت.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
